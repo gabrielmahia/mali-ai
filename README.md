@@ -1,6 +1,7 @@
 # 📈 Mali AI — Kenya Wealth Building Education
 Investment basics, NSE, government bonds, SACCOs, and savings — in Swahili.
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://maliAI.streamlit.app)
+
+*Not deployed yet. Run it yourself: `pip install -r requirements.txt && streamlit run app.py`*
 ## Features
 - 📊 NSE and stock market education
 - 🏦 SACCO discovery and comparison
